@@ -9,8 +9,6 @@ Language: Python
 
 Data & Analysis: pandas, numpy
 
-Visualization: seaborn, matplotlib
-
 Machine Learning: scikit-learn 
 
 Environments: Jupyter Notebook 
