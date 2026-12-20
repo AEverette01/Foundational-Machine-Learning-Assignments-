@@ -1,1 +1,1 @@
-A consolidated repository of my foundational machine learning assignments from Foundations of Machine Learning Models (DTSC-670) at Eastern University. Each folder contains the Python notebooks, scripts, visualizations, and write-ups covering data preparation, exploratory analysis, core ML algorithms, model evaluation, and analytical reporting.
+A consolidated repository of my foundational machine learning assignments from Foundations of Machine Learning Models (DTSC-670) at Eastern University.
