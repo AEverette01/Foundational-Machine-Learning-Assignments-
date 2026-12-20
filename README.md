@@ -11,6 +11,6 @@ Data & Analysis: pandas, numpy
 
 Visualization: seaborn, matplotlib
 
-Machine Learning: scikit-learn (plus any others used)
+Machine Learning: scikit-learn 
 
-Environments: Jupyter Notebook / Google Colab
+Environments: Jupyter Notebook 
